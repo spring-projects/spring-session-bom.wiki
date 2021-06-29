@@ -12,4 +12,4 @@ See https://spring.io/projects/spring-session[spring.io/projects/spring-session]
 == Release Notes
 See the following release notes for upgrade instructions and *new and noteworthy* features:
 
-* https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2021.0-Release-Notes[2020.0]
+* https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2021.0-Release-Notes[2021.0]
