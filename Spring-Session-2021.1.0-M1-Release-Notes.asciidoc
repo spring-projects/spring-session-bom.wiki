@@ -1,0 +1,15 @@
+== Upgrading from Spring Session BOM 2021.0
+
+=== Spring Session Core
+
+=== Cookie path
+In order to align with the current behavior of Tomcat, Jetty and Undertow, we no longer add a trailing slash (`/`) to the context path in `DefaultCookieSerializer`.
+
+=== Dependency Upgrades
+Spring Session BOM 2021.1 moves to:
+
+* https://spring.io/blog/2021/08/12/spring-data-2021-1-0-m2-released[Spring Data 2021.1]
+* https://docs.spring.io/spring-security/site/docs/5.6.x/reference/html5/#new[Spring Security 5.6]
+
+
+
