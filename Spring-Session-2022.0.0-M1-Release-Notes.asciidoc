@@ -1,0 +1,10 @@
+== Upgrading from Spring Session BOM 2021.2
+
+This initial 2022.0 milestone covers the baseline upgrade efforts, in particular requiring JDK 17+ and migrating to the Jakarta EE 9 APIs, required by Spring Framework 6, as announced in this https://spring.io/blog/2021/09/02/a-java-17-and-jakarta-ee-9-baseline-for-spring-framework-6[blog post].
+
+=== Dependency Upgrades
+Spring Session BOM 2022.0 moves to:
+
+* https://spring.io/blog/2022/01/13/spring-framework-6-0-0-m2-and-5-3-15-available-now[Spring Framework 6.0]
+* https://spring.io/blog/2022/01/14/first-spring-data-2022-0-0-and-2021-2-0-milestones-released[Spring Data 2022.0]
+* https://docs.spring.io/spring-security/reference/6.0.0-M1/whats-new.html[Spring Security 6.0]
