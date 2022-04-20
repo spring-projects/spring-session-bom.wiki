@@ -1,5 +1,5 @@
 === Dependency Upgrades
 Spring Session BOM 2021.2 moves to:
 
-* https://spring.io/blog/2022/01/14/first-spring-data-2022-0-0-and-2021-2-0-milestones-released[Spring Data 2021.2]
-* https://docs.spring.io/spring-security/reference/5.7.0-M1/whats-new.html[Spring Security 5.7]
+* https://spring.io/blog/2022/04/19/spring-data-2021-2-0-rc1-2021-1-4-and-2021-0-11-released[Spring Data 2021.2]
+* https://docs.spring.io/spring-security/reference/5.7.0-RC1/whats-new.html[Spring Security 5.7]
