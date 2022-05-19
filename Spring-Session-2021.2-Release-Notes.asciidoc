@@ -1,4 +1,18 @@
-Full release notes will be available when 2021.2 has been released. For now you can check out the release notes for the individual milestones:
+== Upgrading from Spring Session BOM 2020.0
 
-* https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2021.2.0-M1-Release-Notes[2021.2.0-M1 (preview)]
-* https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2021.2.0-RC1-Release-Notes[2021.2.0-RC1 (preview)]
+=== Spring Session Data Redis
+
+=== Redis key namespace configurations
+
+- Fix bug in JDBC `SaveMode.ON_GET_ATTRIBUTE` [#2040](https://github.com/spring-projects/spring-session/pull/2040)
+- Memory leak in Index for principal `null` in Redis [#1987](https://github.com/spring-projects/spring-session/issues/1987)
+
+
+=== Dependency Upgrades
+Spring Session BOM 2021.2 moves to:
+
+* https://spring.io/blog/2022/05/13/spring-data-2021-2-and-2022-0-m4-released[Spring Data 2021.2]
+* https://docs.spring.io/spring-security/reference/5.7/whats-new.html[Spring Security 5.7]
+
+
+
