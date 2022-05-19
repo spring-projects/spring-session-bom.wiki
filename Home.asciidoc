@@ -13,6 +13,6 @@ See https://spring.io/projects/spring-session[spring.io/projects/spring-session]
 See the following release notes for upgrade instructions and *new and noteworthy* features:
 
 * https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2022.0-Release-Notes-(preview)[2022.0 (preview)]
-* https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2021.2-Release-Notes-(preview)[2021.2 (preview)]
+* https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2021.2-Release-Notes[2021.2]
 * https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2021.1-Release-Notes[2021.1]
 * https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2021.0-Release-Notes[2021.0]
