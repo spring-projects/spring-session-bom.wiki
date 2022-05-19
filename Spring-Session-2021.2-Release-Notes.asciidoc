@@ -4,8 +4,8 @@
 
 === Redis key namespace configurations
 
-- Fix bug in JDBC `SaveMode.ON_GET_ATTRIBUTE` [#2040](https://github.com/spring-projects/spring-session/pull/2040)
-- Memory leak in Index for principal `null` in Redis [#1987](https://github.com/spring-projects/spring-session/issues/1987)
+- Fix bug in JDBC `SaveMode.ON_GET_ATTRIBUTE` https://github.com/spring-projects/spring-session/pull/2040[#2040]
+- Memory leak in Index for principal `null` in Redis https://github.com/spring-projects/spring-session/issues/1987[#1987]
 
 
 === Dependency Upgrades
