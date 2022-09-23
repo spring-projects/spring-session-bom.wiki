@@ -1,7 +1,7 @@
 The release includes updates to latest dependencies and fixes for those updates. Some highlights include:
 
 
-## Spring Session
+== Spring Session
 * Restructure Redis HttpSession configuration support
 https://github.com/spring-projects/spring-session/pull/2123[#2123]
 * Use text blocks for SQL statements
@@ -15,6 +15,10 @@ https://github.com/spring-projects/spring-session/issues/2108[#2108]
 https://github.com/spring-projects/spring-session/issues/2104[#2104]
 * Add native-image support for JDBC schema files
 https://github.com/spring-projects/spring-session/issues/2103[#2103]
+
+NOTE: Spring Session Data Geode did not release, so it remained on the same version as the previous release. 
+
+== Changelogs
 
 For details refer to the relevant changelogs
 
