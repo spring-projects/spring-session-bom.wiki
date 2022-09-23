@@ -1,0 +1,17 @@
+The release includes updates to latest dependencies and fixes for those updates. Some highlights include:
+
+
+## Spring Session
+
+- Restructure Redis HttpSession configuration support [#2123](https://github.com/spring-projects/spring-session/pull/2123)
+- Use text blocks for SQL statements [#2137](https://github.com/spring-projects/spring-session/pull/2137)
+- Improve spring-session-docs module [#2134](https://github.com/spring-projects/spring-session/pull/2134)
+- Adapt DuplicateKeyException on insertSessionAttributes to new SQL Exception Translator [#2108](https://github.com/spring-projects/spring-session/issues/2108)
+- Add native-image support for Core classes [#2104](https://github.com/spring-projects/spring-session/issues/2104)
+- Add native-image support for JDBC schema files [#2103](https://github.com/spring-projects/spring-session/issues/2103)
+
+## Changelogs
+
+For details refer to the relevant changelogs
+
+* [Spring Session 3.0.0-M4 Changelog](https://github.com/spring-projects/spring-session/releases/tag/3.0.0-M4)
