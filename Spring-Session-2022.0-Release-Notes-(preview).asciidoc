@@ -3,3 +3,4 @@ Full release notes will be available when 2022.0 has been released. For now you 
 * https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2022.0.0-M1-Release-Notes[2022.0.0-M1 (preview)]
 * https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2022.0.0-M2-Release-Notes[2022.0.0-M2 (preview)]
 * https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2022.0.0-M3-Release-Notes[2022.0.0-M3 (preview)]
+* https://github.com/spring-projects/spring-session-bom/wiki/Spring-Session-2022.0.0-RC1-Release-Notes[2022.0.0-RC1 (preview)]
