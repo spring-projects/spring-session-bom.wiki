@@ -24,5 +24,5 @@ The BOM no longer uses the CalVer format and now aligns with Spring Session Core
 
 For details refer to the relevant changelogs
 
-* https://github.com/spring-projects/spring-session/releases/tag/3.0.0-RC1[Spring
-Session 3.0.0-RC1 Changelog]
+[Spring
+Session 3.0.0-RC1 Changelog](https://github.com/spring-projects/spring-session/releases/tag/3.0.0-RC1)
