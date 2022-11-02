@@ -1,14 +1,14 @@
 The release includes updates to latest dependencies and fixes for those updates. Some highlights include:
 
-== Spring Session Geode
+## Spring Session Geode
 
 Spring Session Geode [was removed](https://github.com/spring-projects/spring-session-bom/issues/217).
 
-== Spring Session BOM
+##Spring Session BOM
 
 The BOM no longer uses the CalVer format and now aligns with Spring Session Core modules.
 
-== Spring Session
+## Spring Session
 
 - Optimize filter [#2194](https://github.com/spring-projects/spring-session/pull/2194)
 - Avoid inheritance in configuration classes [#2181](https://github.com/spring-projects/spring-session/pull/2181)
