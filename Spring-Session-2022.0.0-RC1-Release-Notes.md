@@ -20,7 +20,7 @@ The BOM no longer uses the CalVer format and now aligns with Spring Session Core
 - Simplify expired session cleanup jobs [#2163](https://github.com/spring-projects/spring-session/pull/2163)
 - Fix max inactive interval setters backwards compatibility [#2176](https://github.com/spring-projects/spring-session/pull/2176)
 
-== Changelogs
+## Changelogs
 
 For details refer to the relevant changelogs
 
