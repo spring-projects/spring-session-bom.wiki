@@ -4,7 +4,7 @@ The release includes updates to latest dependencies and fixes for those updates.
 
 Spring Session Geode [was removed](https://github.com/spring-projects/spring-session-bom/issues/217).
 
-##Spring Session BOM
+## Spring Session BOM
 
 The BOM no longer uses the CalVer format and now aligns with Spring Session Core modules.
 
